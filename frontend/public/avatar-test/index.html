@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADA</title>
+  <link rel="stylesheet" href="avatar.css">
+</head>
+<body>
+  <div id="stage" data-state="idle" data-testid="avatar-stage">
+    <div id="caption" class="caption" data-testid="avatar-caption">
+      <span class="caption-who" id="caption-who">ADA</span>
+      <p class="caption-text" id="caption-text"></p>
+    </div>
+
+    <div id="avatar" data-testid="avatar-canvas"></div>
+
+    <div id="aura" aria-hidden="true">
+      <div class="ring ring-1"></div>
+      <div class="ring ring-2"></div>
+      <div class="ring ring-3"></div>
+      <div class="aura-core" id="aura-core"></div>
+      <div class="orbit"><i></i><i></i><i></i></div>
+    </div>
+
+    <div id="pill" class="pill" data-testid="avatar-status-pill">
+      <i class="pill-dot"></i><span id="pill-text">Idle</span>
+    </div>
+
+    <div id="loader" class="loader" data-testid="avatar-loader">
+      <div class="loader-ring"></div>
+      <span id="loader-text">Booting ADA…</span>
+    </div>
+
+    <div id="demo" class="demo" hidden>
+      <button data-testid="demo-idle" data-s="idle">idle</button>
+      <button data-testid="demo-listen" data-s="listening">listen</button>
+      <button data-testid="demo-think" data-s="thinking">think</button>
+      <button data-testid="demo-exec" data-s="executing">exec</button>
+      <button data-testid="demo-speak" id="demo-speak">speak</button>
+      <button data-testid="demo-walk-left" id="demo-walk-l">walk ←</button>
+      <button data-testid="demo-walk-right" id="demo-walk-r">walk →</button>
+      <button data-testid="demo-wave" id="demo-wave">wave</button>
+    </div>
+  </div>
+  <script src="robot.bundle.js"></script>
+</body>
+</html>

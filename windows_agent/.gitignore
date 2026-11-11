@@ -1,0 +1,5 @@
+assets/kokoro/*.onnx
+assets/kokoro/*.bin
+dist/
+build_out/
+__pycache__/

@@ -1,0 +1,54 @@
+name: Build & Release ADA Windows Distributable
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    name: Build Windows Distribution
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install NSIS
+        run: |
+          choco install nsis -y
+
+      - name: Install Build Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r windows_agent/requirements.txt
+          pip install pyinstaller pillow
+
+      - name: Package Source Bundle
+        shell: pwsh
+        run: |
+          $ver = "${{ github.ref_name }}"
+          if (-not $ver) { $ver = "v2.1.0" }
+          $zipName = "ADA-Windows-AI-Agent-$ver-portable.zip"
+          Compress-Archive -Path "windows_agent\*" -DestinationPath $zipName
+          Write-Output "Created $zipName"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: |
+            ADA-Windows-AI-Agent-*-portable.zip
+          generate_release_notes: true
+          draft: false
+          prerelease: false
+
