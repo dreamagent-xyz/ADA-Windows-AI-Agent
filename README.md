@@ -6,8 +6,8 @@
 
 ### *The High-Speed, Zero-Vision Autonomous Desktop Companion for Windows 10 & 11*
 
-[![CI](https://img.shields.io/github/actions/workflow/status/vikrant-project/ADA-Windows-AI-Agent/ci.yml?branch=main&style=for-the-badge&label=CI&logo=github-actions)](https://github.com/vikrant-project/ADA-Windows-AI-Agent/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/vikrant-project/ADA-Windows-AI-Agent?style=for-the-badge&logo=github)](https://github.com/vikrant-project/ADA-Windows-AI-Agent/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/dreamagent-xyz/ADA-Windows-AI-Agent/ci.yml?branch=main&style=for-the-badge&label=CI&logo=github-actions)](https://github.com/dreamagent-xyz/ADA-Windows-AI-Agent/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/dreamagent-xyz/ADA-Windows-AI-Agent?style=for-the-badge&logo=github)](https://github.com/dreamagent-xyz/ADA-Windows-AI-Agent/releases)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://microsoft.com)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![PySide6](https://img.shields.io/badge/GUI-PySide6%20%2F%20Qt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)](https://www.qt.io)
@@ -122,7 +122,7 @@ ADA runs silently in the background and can be summoned instantly from any appli
 ### 1. Clone & Set Up Environment
 ```powershell
 # Clone the repository
-git clone https://github.com/vikrant-project/ADA-Windows-AI-Agent.git
+git clone https://github.com/dreamagent-xyz/ADA-Windows-AI-Agent.git
 cd ADA-Windows-AI-Agent
 
 # Create and activate virtual environment

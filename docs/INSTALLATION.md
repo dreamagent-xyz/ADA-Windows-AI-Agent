@@ -18,7 +18,7 @@ This guide walks you through setting up and running **ADA (Antigravity AI Deskto
 
 ### Step 1: Clone the Repository
 ```powershell
-git clone https://github.com/vikrant-project/ADA-Windows-AI-Agent.git
+git clone https://github.com/dreamagent-xyz/ADA-Windows-AI-Agent.git
 cd ADA-Windows-AI-Agent
 ```
 
